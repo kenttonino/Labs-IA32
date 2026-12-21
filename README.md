@@ -12,6 +12,8 @@
 
 > - I'm using Debian Linux and GNU Assembler for this learning project.
 
+> - Also, I'm following the AT&T (default for GCC/Clang on Linux) operand order which is __src, dst__
+
 ```bash
 # Build and run the programs.
 # Choose only what you preferred.
