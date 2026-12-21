@@ -1,0 +1,12 @@
+[default_config]
+assembler = "gas"
+instruction_set = "x86"
+
+[default_config.opts]
+compiler = "gcc"
+compile_flags_txt = [
+  "-m32",
+  "-c",
+]
+diagnostics = true
+default_diagnostics = true
