@@ -1,4 +1,4 @@
-# IA-32 Registers
+# X86-64 Registers
 
 `esi`
 > - Extended Source Index.

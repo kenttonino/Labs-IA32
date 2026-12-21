@@ -1,9 +1,9 @@
 # as | GNU Assembler
-# --32 | Intel i386 (32-bit)
-ASSEMBLER = as --32
+# --64 | Intel x86-64 (32-bit)
+ASSEMBLER = as --64
 # ld | GNU Linker
-# -m elf_i386 | Target emulation to produce a 32-bit ELF executable.
-LINKER = ld -m elf_i386
+# -m elf_x86_64 | Target emulation to produce a 64-bit ELF executable.
+LINKER = ld -m elf_x86_64
 
 # --------------------------------- #
 # 																  #

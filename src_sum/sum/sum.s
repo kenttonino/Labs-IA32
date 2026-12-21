@@ -1,9 +1,7 @@
 .global sum
 
+.text
 sum:
-	pushl %ebp
-	movl	%esp, %ebp
-	movl	8(%ebp), %eax
-	addl	12(%ebp), %eax
-	leave
-	ret
+    movl    %edi, %eax          # first argument
+    addl    %esi, %eax          # second argument
+    ret

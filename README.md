@@ -1,6 +1,6 @@
 ## Description
 
-> - Learning the Intel IA-32 ISA assembly.
+> - Learning the Intel x86-64 ISA assembly.
 
 <br />
 <br />
