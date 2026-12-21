@@ -26,3 +26,10 @@ build-loop:
 	${LINKER} ./src_loop/main.o -o ./build/loop
 run-loop: build-loop
 	./build/loop
+
+build-sum:
+	${ASSEMBLER} ./src_sum/sum/sum.s -o ./src_sum/sum/sum.o
+	${ASSEMBLER} ./src_sum/main.s -o ./src_sum/main.o
+	${LINKER} ./src_sum/sum/sum.o ./src_sum/main.o -o ./build/sum
+run-sum:
+	./build/sum
