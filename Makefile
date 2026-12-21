@@ -27,6 +27,11 @@ build-loop:
 run-loop: build-loop
 	./build/loop
 
+# ------------------------------- #
+# 																#
+# Scripts for sum source program. #
+# 																#
+# ------------------------------- #
 build-sum:
 	${ASSEMBLER} ./src_sum/sum/sum.s -o ./src_sum/sum/sum.o
 	${ASSEMBLER} ./src_sum/main.s -o ./src_sum/main.o
