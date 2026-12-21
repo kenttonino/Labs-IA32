@@ -22,3 +22,4 @@ make run-hello
 ## Resources
 
 > - https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
+> - https://www.cs.princeton.edu/courses/archive/spr11/cos217/lectures/14Assembly2.pdf
