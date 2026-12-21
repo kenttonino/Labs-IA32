@@ -16,6 +16,7 @@
 # Build and run the programs.
 # Choose only what you preferred.
 make run-hello
+make run-loop
 ```
 
 
