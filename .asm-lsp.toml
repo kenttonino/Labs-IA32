@@ -1,11 +1,11 @@
 [default_config]
 assembler = "gas"
-instruction_set = "x86"
+instruction_set = "x86-64"
 
 [default_config.opts]
 compiler = "gcc"
 compile_flags_txt = [
-  "-m32",
+  "-m64",
   "-c",
 ]
 diagnostics = true
