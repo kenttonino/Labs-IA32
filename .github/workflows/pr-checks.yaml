@@ -24,5 +24,9 @@ jobs:
       - name: Create build Directory
         run: mkdir -p build
 
-      - name: Build src_hello Code
+      - name: Build src_hello Program
         run: make build-hello
+
+      - name: Build src_loop Program
+        run: make build-loop
+
